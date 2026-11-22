@@ -38,6 +38,93 @@
     ]
   },
   {
+    "id": "scenarios",
+    "slug": "scenarios",
+    "name": "Scenario Designer",
+    "summary": "Build contrasting scenarios from the drivers and uncertainties that shape a question.",
+    "description": "A guided strategic foresight tool based on IARAN’s approach. Frame a question, assess the impact and uncertainty of drivers of change, and combine hypotheses into contrasting scenarios you can write and export.",
+    "subjects": [
+      "methods",
+      "risks"
+    ],
+    "types": [
+      "app",
+      "method-toolkit"
+    ],
+    "platforms": [
+      "Web browser"
+    ],
+    "prerequisites": "Optional AI assistance requires an OpenRouter API key and may incur usage charges.",
+    "coverage": "Not geography-specific",
+    "maturity": "development",
+    "limitations": "Projects are stored in your browser. Export a backup to keep your work. If you use AI assistance, review its suggestions with people who know the context and share only public, non-sensitive information.",
+    "links": {
+      "repository": "https://github.com/humaniverse/scenarios",
+      "docs": "https://github.com/humaniverse/scenarios/blob/main/README.md",
+      "source": "https://github.com/humaniverse/scenarios/blob/main/spec.md",
+      "app": "https://humaniverse.github.io/scenarios/",
+      "license": "https://github.com/humaniverse/scenarios/blob/main/LICENSE"
+    },
+    "keywords": [
+      "anticipatory analysis",
+      "strategic foresight",
+      "scenario planning",
+      "drivers of change",
+      "critical uncertainties"
+    ],
+    "featured": true,
+    "published": true,
+    "reviewedAt": "2026-11-22",
+    "evidence": [
+      "https://github.com/humaniverse/scenarios/blob/main/README.md",
+      "https://github.com/humaniverse/scenarios/blob/main/spec.md",
+      "https://api.github.com/repos/humaniverse/scenarios"
+    ]
+  },
+  {
+    "id": "megatrends",
+    "slug": "megatrends",
+    "name": "Megatrends Observatory",
+    "summary": "Explore how ideas about global megatrends have changed from 1982 to 2026.",
+    "description": "Browse 24 books and reports by theme or year, compare publications, and trace the evidence behind emerging trends. Explore how different assumptions shape three possible futures.",
+    "subjects": [
+      "risks",
+      "methods"
+    ],
+    "types": [
+      "app",
+      "research-project"
+    ],
+    "platforms": [
+      "Web browser"
+    ],
+    "coverage": "Global themes with geographic emphasis varying by publication",
+    "maturity": "unknown",
+    "limitations": "The collection reflects the scope and perspectives of the publications it draws on. Check original sources and look for evidence relevant to your context before using a trend in an analysis.",
+    "links": {
+      "repository": "https://github.com/humaniverse/megatrends",
+      "docs": "https://github.com/humaniverse/megatrends/blob/main/README.md",
+      "source": "https://github.com/humaniverse/megatrends/tree/main/research",
+      "app": "https://humaniverse.github.io/megatrends/"
+    },
+    "keywords": [
+      "anticipatory analysis",
+      "foresight",
+      "horizon scanning",
+      "long-term trends",
+      "scenario planning"
+    ],
+    "featured": true,
+    "published": true,
+    "reviewedAt": "2026-11-22",
+    "evidence": [
+      "https://github.com/humaniverse/megatrends/blob/main/README.md",
+      "https://github.com/humaniverse/megatrends/tree/main/research",
+      "https://api.github.com/repos/humaniverse/megatrends"
+    ],
+    "dataPeriod": "1982–2026 publications"
+  },
+  {
     "id": "deprivation-explorer",
     "slug": "deprivation-explorer",
     "name": "Deprivation Explorer",

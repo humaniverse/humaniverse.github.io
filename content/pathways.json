@@ -229,12 +229,17 @@
     "slug": "anticipatory-analysis",
     "title": "Carry out an anticipatory analysis",
     "summary": "Learn the method, develop an analysis or facilitate a workshop.",
-    "scope": "The field guide works in a browser and is not geography-specific. It supports learning, individual working sessions and workshop facilitation. One working session is stored in your browser; export backups to keep your work.",
+    "scope": "Use the field guide to learn the method or facilitate a workshop, Scenario Designer to develop contrasting futures, and Megatrends Observatory to explore published trends. All three run in a browser.",
     "projectRecommendations": [
       {
         "projectId": "anticipatory-analysis-guide",
         "explanation": "Learn the anticipatory analysis method, develop your own working session or use the facilitation material to run a workshop.",
         "usageNotes": "Choose the learning, working-session or workshop section to suit your task. Export a JSON backup to restore your session later, and export or print the analysis in Markdown. Fictional examples are separate learning material."
+      },
+      {
+        "projectId": "scenarios",
+        "explanation": "Develop contrasting scenarios by assessing drivers of change and combining hypotheses about critical uncertainties.",
+        "usageNotes": "Start with the worked example or use your own question. The full workflow works manually, with optional AI assistance."
       }
     ],
     "supportingResources": [
@@ -244,7 +249,14 @@
         "usageNotes": "Requires R and is under development. You supply the assumptions and how quantities combine; this is an optional estimation method, not an integrated stage of the field guide."
       }
     ],
-    "guidance": "Frame the question, examine evidence and assumptions, and use the guide to structure discussion about what could happen. Document uncertainty and review the analysis as conditions change. Qualitative labels and workshop votes support discussion; the guide does not compute risk scores or automatically select priorities.",
+    "researchResources": [
+      {
+        "projectId": "megatrends",
+        "explanation": "Explore how publications describe long-term trends and use them to identify possible drivers for your analysis.",
+        "usageNotes": "Trace trends to the original publications and check how they apply to the place and people in your analysis."
+      }
+    ],
+    "guidance": "Frame the question, examine evidence and assumptions, and use the field guide to structure discussion about what could happen. Document uncertainty and review your analysis as conditions change. If you develop scenarios, record the assumptions that distinguish them and what evidence would make you revisit them.",
     "relatedPathways": [
       {
         "pathwayId": "compare-country-vulnerability",
@@ -258,9 +270,11 @@
     "relatedCatalogueQuery": "q=anticipatory",
     "featured": true,
     "published": true,
-    "reviewedAt": "2026-11-01",
+    "reviewedAt": "2026-11-22",
     "evidence": [
       "https://github.com/humaniverse/anticipatory-analysis-guide/blob/main/README.md",
+      "https://github.com/humaniverse/scenarios/blob/main/README.md",
+      "https://github.com/humaniverse/megatrends/blob/main/README.md",
       "https://github.com/humaniverse/fermi/blob/master/README.md"
     ]
   },

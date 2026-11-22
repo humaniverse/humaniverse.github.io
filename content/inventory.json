@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-11-01",
-  "source": "GitHub public repository search: org:humaniverse is:public (30 results; one page of 100)",
+  "source": "GitHub public repository search: org:humaniverse is:public (30 results on 2026-11-01), with later additions verified against individual repositories",
   "repositories": [
     {
       "repository": "humaniverse/geographr",
@@ -328,6 +328,34 @@
       },
       "description": "An interactive guide to anticipatory analysis.",
       "homepage": "http://humaniverse.github.io/anticipatory-analysis-guide/",
+      "fork": false,
+      "disposition": "included",
+      "reason": "Public user-facing resource; one canonical catalogue record, including any related app."
+    },
+    {
+      "repository": "humaniverse/scenarios",
+      "url": "https://github.com/humaniverse/scenarios",
+      "reviewedAt": "2026-11-22",
+      "readme": {
+        "url": "https://github.com/humaniverse/scenarios/blob/main/README.md",
+        "sha": "cb04be0038d1525e5932d2ce251e2b98f0cd6579"
+      },
+      "description": "AI-augmented scenario designer",
+      "homepage": "https://humaniverse.github.io/scenarios/",
+      "fork": false,
+      "disposition": "included",
+      "reason": "Public user-facing resource; one canonical catalogue record, including any related app."
+    },
+    {
+      "repository": "humaniverse/megatrends",
+      "url": "https://github.com/humaniverse/megatrends",
+      "reviewedAt": "2026-11-22",
+      "readme": {
+        "url": "https://github.com/humaniverse/megatrends/blob/main/README.md",
+        "sha": "9224b2077acd3ab54870b6da804415186bd4aa49"
+      },
+      "description": "Explore how megatrends have evolved from 1982 to 2026 (and beyond)",
+      "homepage": "https://humaniverse.github.io/megatrends/",
       "fork": false,
       "disposition": "included",
       "reason": "Public user-facing resource; one canonical catalogue record, including any related app."
