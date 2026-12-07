@@ -18,7 +18,7 @@ export function buildSite() {
   const { projects, pathways, featuredProjects } = loadContent();
   const featuredPathways = pathways.filter(p => p.featured);
   const taskPreview = featuredPathways.length ? featuredPathways : pathways.slice(0, 3);
-  const origin = new URL(process.env.SITE_URL || 'https://humaniverse.github.io');
+  const origin = new URL(process.env.SITE_URL || 'https://humaniverse.org');
   if (!['https:', 'http:'].includes(origin.protocol) || origin.pathname !== '/' || origin.search || origin.hash) throw Error('SITE_URL must be a deployment origin without a path, query or fragment.');
   const dist = resolve(root, 'dist');
   rmSync(dist, { recursive: true, force: true });
